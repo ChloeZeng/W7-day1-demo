@@ -22,7 +22,14 @@ function App() {
         <Switch>
           <Route exact path="/" render={() => <h2>Select an animation</h2>} />
           <Route path="/animation1" component={AnimationOne} />
-          <Route path="/animation2" component={AnimationTwo} />
+          <Route
+              path="/animation2"
+              render={() => (
+                <div style={{ width: "100%", height: "100vh" }}>
+                  <AnimationTwo />
+                </div>
+              )}
+            />
           <Route path="/animation3" component={AnimationThree} />
         </Switch>
       </div>

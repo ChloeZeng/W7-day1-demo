@@ -1,9 +1,20 @@
 import React from "react";
-import BarChart from "./BarChart";
-import "./barchart.css";
+import { Canvas } from "@react-vertex/core";
+import { useViewportSize } from "@react-vertex/dom-hooks";
+import Scene from "./Scene";
+
+function AnimationTwoContent() {
+  const { width, height } = useViewportSize();
+
+  return (
+    <Canvas width={width} height={height}>
+      <Scene />
+    </Canvas>
+  );
+}
 
 function AnimationTwo() {
-  return <BarChart />;
+  return <AnimationTwoContent />;
 }
 
 export default AnimationTwo;
